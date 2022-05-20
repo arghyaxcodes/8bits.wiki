@@ -1,1 +1,0 @@
-Main Source → https://www.freecodecamp.org/news/how-to-build-a-serverless-app/
