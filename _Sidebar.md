@@ -2,3 +2,4 @@
 1. [Prerequisites](https://github.com/uiuxarghya/8bits/wiki/Prerequisites)
 1. [Let's Get Started!](https://github.com/uiuxarghya/8bits/wiki/Let's-Get-Started!)
 1. [Install the React UI Library with Design System](https://github.com/uiuxarghya/8bits/wiki/Install-the-React-UI-Library-with-Design-System)
+1. [How to Style Our Web App](https://github.com/uiuxarghya/8bits/wiki/How-to-Style-Our-Web-App)
