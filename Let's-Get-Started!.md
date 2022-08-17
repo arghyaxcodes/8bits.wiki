@@ -40,7 +40,7 @@ That's how our project tree looks after the changes:
 
 <div>
 
-<img width="50%" src="https://www.freecodecamp.org/news/content/images/2021/03/file-name-change.png">
+<img src="https://www.freecodecamp.org/news/content/images/2021/03/file-name-change.png">
 
 </div>
 
