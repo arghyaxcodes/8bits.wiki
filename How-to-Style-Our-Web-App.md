@@ -169,7 +169,7 @@ $ touch styles/Home.module.css
 Now we need to add some styles:
 
 ```css
-// @file: https://github.com/mateuszsokola/yals/blob/main/styles/Home.module.css
+// @file: https://github.com/uiuxarghya/8bits/blob/main/styles/Home.module.css
 .logo {
   float: left;
   width: 120px;
